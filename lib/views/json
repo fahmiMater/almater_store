@@ -1,0 +1,100 @@
+{status: "success", code: "SUCCESS_GET_USER_PERMISSIONS_TREE",…}
+code
+: 
+"SUCCESS_GET_USER_PERMISSIONS_TREE"
+data
+: 
+{permissionsShow: "granted",…}
+permissionsShow
+: 
+"granted"
+permissionsTree
+: 
+[{tenant_id: 20, tenant_name_ar: "الكيان الأول", tenant_domain: "2zakat123",…}]
+0
+: 
+{tenant_id: 20, tenant_name_ar: "الكيان الأول", tenant_domain: "2zakat123",…}
+systems
+: 
+[{tenant_id: 2, system_id: 1, system_name: "نظام ادارة المستخدمين", system_code: "SYS0001",…}]
+0
+: 
+{tenant_id: 2, system_id: 1, system_name: "نظام ادارة المستخدمين", system_code: "SYS0001",…}
+structures
+: 
+[,…]
+0
+: 
+{system_id: 1, structure_id: 7, structure_name: "المستخدمون", structure_code: "USER", parent_id: 0,…}
+1
+: 
+{system_id: 1, structure_id: 21, structure_name: "الملف الشخصي", structure_code: "PROFILE",…}
+2
+: 
+{system_id: 1, structure_id: 22, structure_name: "الإيقافات", structure_code: "SUSPEND", parent_id: 0,…}
+3
+: 
+{system_id: 1, structure_id: 8, structure_name: "مجموعة صلاحيات العمليات",…}
+4
+: 
+{system_id: 1, structure_id: 1, structure_name: "الكيان", structure_code: "TENANT", parent_id: 0,…}
+5
+: 
+{system_id: 1, structure_id: 10, structure_name: "التقارير", structure_code: "REPORT", parent_id: 0,…}
+6
+: 
+{system_id: 1, structure_id: 25, structure_name: "مجموعة صلاحيات المدخلات الرئيسية",…}
+7
+: 
+{system_id: 1, structure_id: 20, structure_name: "مجموعات المستخدمين", structure_code: "USERGROUP",…}
+8
+: 
+{system_id: 1, structure_id: 17, structure_name: "المفضلات", structure_code: "FAVORITE", parent_id: 0,…}
+system_code
+: 
+"SYS0001"
+system_document_path
+: 
+"/doc"
+system_endpoint
+: 
+"/systems"
+system_id
+: 
+1
+system_logo_path
+: 
+null
+system_name
+: 
+"نظام ادارة المستخدمين"
+system_order
+: 
+1
+system_settings
+: 
+null
+system_status
+: 
+1
+system_support_contact
+: 
+"/contact"
+tenant_id
+: 
+2
+tenant_domain
+: 
+"2zakat123"
+tenant_id
+: 
+20
+tenant_name_ar
+: 
+"الكيان الأول"
+message
+: 
+"تم جلب شجرة صلاحيات المستخدم بنجاح"
+status
+: 
+"success"
