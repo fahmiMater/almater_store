@@ -10,6 +10,7 @@ class AuthViewmodel extends ChangeNotifier {
   String? error;
   Map<String, dynamic>? userData;
   AuthViewmodel(this.repo);
+  //Future<bool> login(String email, String password) async 
   Future<void> login(String email, String password) async {
     _setLoading(true);
     final result = await repo.login(email, password);
